@@ -1,0 +1,16 @@
+src/dyld_symbols.rs
+  h_8b0c426ac9a924 43-47,560-562,585,651-652,655,671
+src/emulate/memory.rs
+  h_8b0c426ac9a924 165-167,180,341-409,552-572
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a4c2c3d545e4709d513c392615790559db8a5666",
+  "prompts": {},
+  "humans": {
+    "h_8b0c426ac9a924": {
+      "author": "Harsha Vardhan <harsha@ansl.ai>"
+    }
+  }
+}
