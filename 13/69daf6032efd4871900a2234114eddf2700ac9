@@ -1,0 +1,20 @@
+src/dyld_inplace.rs
+  h_8b0c426ac9a924 902
+src/dyld_query.rs
+  h_8b0c426ac9a924 344
+src/native_view.rs
+  h_8b0c426ac9a924 178,207-217,221,275,282-297,403,419
+tests/dyld_inplace.rs
+  h_8b0c426ac9a924 594-653
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "1369daf6032efd4871900a2234114eddf2700ac9",
+  "prompts": {},
+  "humans": {
+    "h_8b0c426ac9a924": {
+      "author": "Harsha Vardhan <harsha@ansl.ai>"
+    }
+  }
+}
