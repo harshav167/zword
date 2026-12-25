@@ -1,0 +1,20 @@
+src/decompile/callees.rs
+  h_8b0c426ac9a924 260-263
+src/decompile/pipeline.rs
+  h_8b0c426ac9a924 1682
+src/decompile/ssa_build.rs
+  h_8b0c426ac9a924 72-76,88,4061-4062,4180-4181,4183,4426,6269-6271,6274-6276,6279,6285
+src/onecall.rs
+  h_8b0c426ac9a924 8389-8399
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "17da21a038470695f8f143c4cc5c887c736d4336",
+  "prompts": {},
+  "humans": {
+    "h_8b0c426ac9a924": {
+      "author": "Harsha Vardhan <harsha@ansl.ai>"
+    }
+  }
+}
