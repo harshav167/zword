@@ -1,0 +1,36 @@
+docs/objc-swift-metadata.md
+  h_8b0c426ac9a924 39-56
+docs/quickstart-agents.md
+  h_8b0c426ac9a924 74-85
+src/bin/zword-mcp.rs
+  h_8b0c426ac9a924 504,506,515,518-519,4732-4733,5792-5795,6047-6050,11735-11741,11778,11815-11817,22472
+src/bin/zword_mcp/decompile_budget.rs
+  h_8b0c426ac9a924 255-262,269-291,294-313,318-334,347-350,547-592
+src/demangle_swift.rs
+  h_8b0c426ac9a924 55-151,186-187,189,192,195-198,201-215,336-364,368,440-449,460,484,566,590-591,598-603,656,940,1519-1523,1681-1684,1687-1691,1695-1731,1734-1738,1742-1746,1752-1756,1763,1773,1784,1787-1807,1810,1817-1821,1823-1826,1830,1839-1863,1865-1883,1891,1897-1902,2323-2719
+src/main.rs
+  h_8b0c426ac9a924 422-424,619-626,666,669-671,686-688,2054-2056,4820,4822-4825,4827-4830,4867,4870
+src/onecall.rs
+  h_8b0c426ac9a924 6156-6157,6169,6303,6377,6943,6945,6957-6958,7310-7312,7315-7330,7736-7740,8427-8430
+src/onecall/swift_present.rs
+  h_8b0c426ac9a924 1-1735
+tests/dyld_builder/mod.rs
+  h_8b0c426ac9a924 116-122,135-137,140-152,999,1005,1013-1014,1018-1022,1231-1240,1365
+tests/fixtures/LaunchDelegate.swift
+  h_8b0c426ac9a924 1-33
+tests/swift_demangle.rs
+  h_8b0c426ac9a924 7-10,335-447
+tests/swift_presentation.rs
+  h_8b0c426ac9a924 1-1039
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ebedd79ca658d4edcfc671fd4b4afe804fdc6171",
+  "prompts": {},
+  "humans": {
+    "h_8b0c426ac9a924": {
+      "author": "Harsha Vardhan <harsha@ansl.ai>"
+    }
+  }
+}
