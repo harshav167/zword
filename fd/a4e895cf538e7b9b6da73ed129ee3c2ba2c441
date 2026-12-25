@@ -1,0 +1,60 @@
+docs/dyld-shared-cache.md
+  h_8b0c426ac9a924 294-342
+docs/objc-swift-metadata.md
+  h_8b0c426ac9a924 27
+src/analysis.rs
+  h_8b0c426ac9a924 5832-5842
+src/decompile/callees.rs
+  h_8b0c426ac9a924 3664-3667,3670-3677,3679,3681,3725-3729,3749-3754,4061,4098-4108,4528-4540,7573
+src/decompile/callees_tests.rs
+  h_8b0c426ac9a924 1616-1618,1624-1628,1631,1646-1684
+src/decompile/objc_messages.rs
+  h_8b0c426ac9a924 85-86,102,194-199,286-291
+src/dyld_analysis.rs
+  h_8b0c426ac9a924 38,71-74,150-153,193-196,537
+src/dyld_analysis/binding.rs
+  h_8b0c426ac9a924 1-305
+src/dyld_code.rs
+  h_8b0c426ac9a924 261
+src/dyld_inplace.rs
+  h_8b0c426ac9a924 596-606,609-617,706-905
+src/dyld_inplace/tests.rs
+  h_8b0c426ac9a924 183-205
+src/dyld_meta.rs
+  h_8b0c426ac9a924 90-97,121-137
+src/dyld_symbols.rs
+  h_8b0c426ac9a924 702-706,814-816,828-838,846-869,872-881
+src/dyld_view.rs
+  h_8b0c426ac9a924 469,535-537,553-559,577,587
+src/image.rs
+  h_8b0c426ac9a924 2184-2194
+src/macho_meta_query.rs
+  h_8b0c426ac9a924 142-147
+src/native_view.rs
+  h_8b0c426ac9a924 178,183-202
+src/objc.rs
+  h_8b0c426ac9a924 82-83,266,350-356,359-360,510,516,524-541,547,551,1137-1145,1203,1245,1247,1279
+src/onecall.rs
+  h_8b0c426ac9a924 7151-7164,7210-7212
+src/store.rs
+  h_8b0c426ac9a924 3179-3182,4537-4541,4584-4588,4625-4629,4859-4867,4917-4922,4927,5037-5044,5053,5090
+src/sweep.rs
+  h_8b0c426ac9a924 240-241,275-284,629-630,1062-1063,1405-1406,1740-1741,1772,2127-2128,5447-5448,5849,5857,6559-6560,7899,14659-14680,14693
+tests/dyld_cache_support.rs
+  h_8b0c426ac9a924 741-786
+tests/objc_metadata.rs
+  h_8b0c426ac9a924 748-822
+tests/x1_cache_views.rs
+  h_8b0c426ac9a924 201-202,296
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "fda4e895cf538e7b9b6da73ed129ee3c2ba2c441",
+  "prompts": {},
+  "humans": {
+    "h_8b0c426ac9a924": {
+      "author": "Harsha Vardhan <harsha@ansl.ai>"
+    }
+  }
+}
