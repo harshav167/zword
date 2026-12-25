@@ -1,0 +1,56 @@
+docs/pseudocode-semantics.md
+  h_8b0c426ac9a924 514-538
+scripts/prototypes/check-swift-runtime.py
+  h_8b0c426ac9a924 22-38
+src/c_export/mod.rs
+  h_8b0c426ac9a924 110-151
+src/decomp_store.rs
+  h_8b0c426ac9a924 3570,3633-3636,3857-3872,4181,4197,4206-4223,4226,4229-4237,4481,5338-5348,6163-6181,8710-8751
+src/decompile/callees.rs
+  h_8b0c426ac9a924 255,261,3487-3489,4060-4078
+src/decompile/calls.rs
+  h_8b0c426ac9a924 497-502,2927-2928,2930-2934,5786
+src/decompile/elf_plt_exports.rs
+  h_8b0c426ac9a924 365-368
+src/decompile/emit.rs
+  h_8b0c426ac9a924 614
+src/decompile/emit_text.rs
+  h_8b0c426ac9a924 5770
+src/decompile/itanium_names.rs
+  h_8b0c426ac9a924 774-777
+src/decompile/library_types.rs
+  h_8b0c426ac9a924 826
+src/decompile/pe32_thunks.rs
+  h_8b0c426ac9a924 141-144
+src/decompile/pipeline.rs
+  h_8b0c426ac9a924 3068-3081,3083-3092,3095,3097-3100
+src/decompile/readable_declarations.rs
+  h_8b0c426ac9a924 62-63,72,85,97,100,110,122-124,143,146
+src/decompile/swift_runtime.rs
+  h_8b0c426ac9a924 5,26-45
+tests/fixtures/void_callees/README.md
+  h_8b0c426ac9a924 112-146
+tests/fixtures/void_callees/Swift.tbd
+  h_8b0c426ac9a924 1-8
+tests/fixtures/void_callees/abort.tbd
+  h_8b0c426ac9a924 1-8
+tests/fixtures/void_callees/build.sh
+  h_8b0c426ac9a924 36-39
+tests/fixtures/void_callees/runtime.s
+  h_8b0c426ac9a924 1-40
+tests/fixtures/void_callees/termination.s
+  h_8b0c426ac9a924 1-15
+tests/void_callees.rs
+  h_8b0c426ac9a924 377-535
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "eaee619c9a7285bb38110fc3e7a2f714748de11f",
+  "prompts": {},
+  "humans": {
+    "h_8b0c426ac9a924": {
+      "author": "Harsha Vardhan <harsha@ansl.ai>"
+    }
+  }
+}
