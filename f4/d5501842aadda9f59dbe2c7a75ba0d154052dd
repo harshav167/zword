@@ -1,0 +1,16 @@
+src/decompile/callees.rs
+  h_8b0c426ac9a924 3670-3678,4070-4074
+src/decompile/callees_tests.rs
+  h_8b0c426ac9a924 1685-1721
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f4d5501842aadda9f59dbe2c7a75ba0d154052dd",
+  "prompts": {},
+  "humans": {
+    "h_8b0c426ac9a924": {
+      "author": "Harsha Vardhan <harsha@ansl.ai>"
+    }
+  }
+}
