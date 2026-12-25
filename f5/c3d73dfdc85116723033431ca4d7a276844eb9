@@ -1,0 +1,128 @@
+docs/prototype-sources.md
+  h_8b0c426ac9a924 597-624
+docs/pseudocode-semantics.md
+  h_8b0c426ac9a924 504-524,529-530
+scripts/prototypes/check-swift-runtime.py
+  h_8b0c426ac9a924 1-21
+scripts/prototypes/swift-runtime.py
+  h_8b0c426ac9a924 1-113
+src/bin/zword-protogen.rs
+  h_8b0c426ac9a924 3848-3863
+src/c_export/mod.rs
+  h_8b0c426ac9a924 88-109
+src/decomp_store.rs
+  h_8b0c426ac9a924 3365-3366,3569,3622-3633,3847-3854,4160,4172,4174-4193,4195-4206,4439,4911-4921,5296-5308,6081-6109,8557-8637,11438-11443,11445,12296,12299-12302
+src/decomp_store/mixed_status_tests.rs
+  h_8b0c426ac9a924 104
+src/decompile.rs
+  h_8b0c426ac9a924 177
+src/decompile/callees.rs
+  h_8b0c426ac9a924 51,155-156,174,178,207,253-255,261-263,848-851,3420-3551,3641-3762,4125-4165,5186-5292,5508-5511,6619-6622,6667-6673,6680,6685-6692,6744-6746,6755,6758-6763,6786-6791,6796-6820,7052-7082,7085-7087,7242-7246,7574-7579,7587-7589,7603-7607,7619-7635,7653-7660,7679-7680,7803-7811
+src/decompile/callees_tests.rs
+  h_8b0c426ac9a924 25-124,1452-1638
+src/decompile/calls.rs
+  h_8b0c426ac9a924 169-239,487-496,2140-2145,2817-2888,2893-2906,2908,2911-2912,2915-2929,2932-2944,4939,5200-5206,5209-5213,5217-5249,5253-5259,5494-5497,5499-5507,5762-5766,5772,5775,5784,5787,5789,6012,6033,6110
+src/decompile/confidence.rs
+  h_8b0c426ac9a924 25-33
+src/decompile/elf_plt_exports.rs
+  h_8b0c426ac9a924 365-368
+src/decompile/emit.rs
+  h_8b0c426ac9a924 578-596,602-620
+src/decompile/emit_text.rs
+  h_8b0c426ac9a924 5769-5773,5840-5843,5869-5879
+src/decompile/hir.rs
+  h_8b0c426ac9a924 1079-1093
+src/decompile/itanium_names.rs
+  h_8b0c426ac9a924 774-777
+src/decompile/library_types.rs
+  h_8b0c426ac9a924 1960-1977
+src/decompile/library_types/declared.rs
+  h_8b0c426ac9a924 261-276
+src/decompile/pe32_thunks.rs
+  h_8b0c426ac9a924 141-144
+src/decompile/pipeline.rs
+  h_8b0c426ac9a924 1361-1370,1583-1584,1586-1596,1598-1604,1680,1733-1734,1999,2113,2214-2224,2261,3050-3076
+src/decompile/profile.rs
+  h_8b0c426ac9a924 586-592,1347-1350,1828-1831,1960,1993-1995,2695-2697,2939-2945,2950-2952,3941-4032,4038-4042,4045-4049,4402,4598-4602,4982,5793-5797,6427-6432,7160-7164,7172,7185-7186,7188,7191-7194,7256-7290,7644,7977-7983,8182-8184,8255-8256,9132-9140,9981,9986-9989,10007,10056-10059,10393-10396,11582-11585,11831,11833,11836-11839,11850-11851
+src/decompile/rules_tests.rs
+  h_8b0c426ac9a924 60-61
+src/decompile/same_callee_answers_tests.rs
+  h_8b0c426ac9a924 255-313
+src/decompile/ssa_build.rs
+  h_8b0c426ac9a924 4311-4312
+src/decompile/summary.rs
+  h_8b0c426ac9a924 713,745-748,779
+src/decompile/swift_rows.in
+  h_8b0c426ac9a924 1-316
+src/decompile/swift_runtime.rs
+  h_8b0c426ac9a924 1-53
+src/dyld_reader.rs
+  h_8b0c426ac9a924 1630
+src/sweep.rs
+  h_8b0c426ac9a924 233,240-243,248,273-282,614-620,1048-1049,1389-1390,1720-1721,1751,1826,1840,1856,1874,1894,1916,1940,1966,1998,2034,2076,2079,2082,2084,2100,2104-2107,2152,3515,3619,3931,4181,5423-5424,6092,6537-6538,7459,7874-7876
+src/sweep/action_pad_tests.rs
+  h_8b0c426ac9a924 496,501,503-504,506-508
+src/sweep/tests/dispatch_keys.rs
+  h_8b0c426ac9a924 102-104,151-159,240-244,263-275,295,743,749-750,755
+tests/fixtures/LaunchDelegate.swift
+  h_8b0c426ac9a924 34-45
+tests/fixtures/macho_fixups/builder.rs
+  h_8b0c426ac9a924 33-101
+tests/fixtures/void_callees/CoreFoundation.tbd
+  h_8b0c426ac9a924 1-8
+tests/fixtures/void_callees/IOKit.tbd
+  h_8b0c426ac9a924 1-8
+tests/fixtures/void_callees/README.md
+  h_8b0c426ac9a924 1-111
+tests/fixtures/void_callees/System.tbd
+  h_8b0c426ac9a924 1-8
+tests/fixtures/void_callees/binding.s
+  h_8b0c426ac9a924 1-34
+tests/fixtures/void_callees/build.sh
+  h_8b0c426ac9a924 1-35
+tests/fixtures/void_callees/flat-arm64.otool.txt
+  h_8b0c426ac9a924 1-104
+tests/fixtures/void_callees/helper.tbd
+  h_8b0c426ac9a924 1-8
+tests/fixtures/void_callees/lookalike-arm64.otool.txt
+  h_8b0c426ac9a924 1-104
+tests/fixtures/void_callees/lookalike.tbd
+  h_8b0c426ac9a924 1-8
+tests/fixtures/void_callees/merge-arm64.otool.txt
+  h_8b0c426ac9a924 1-32
+tests/fixtures/void_callees/merge.s
+  h_8b0c426ac9a924 1-25
+tests/fixtures/void_callees/objc.tbd
+  h_8b0c426ac9a924 1-8
+tests/fixtures/void_callees/pool.m
+  h_8b0c426ac9a924 1-5
+tests/fixtures/void_callees/send-arm64.otool.txt
+  h_8b0c426ac9a924 1-12
+tests/fixtures/void_callees/send.c
+  h_8b0c426ac9a924 1-8
+tests/fixtures/void_callees/void-arm64.otool.txt
+  h_8b0c426ac9a924 1-104
+tests/fixtures/void_callees/void-arm64e.otool.txt
+  h_8b0c426ac9a924 1-125
+tests/fixtures/void_callees/void.c
+  h_8b0c426ac9a924 1-45
+tests/fixtures/void_callees/weak-arm64.otool.txt
+  h_8b0c426ac9a924 1-128
+tests/sweep_matches_decompile.rs
+  h_8b0c426ac9a924 5,21-23,272-337,349-352
+tests/void_callees.rs
+  h_8b0c426ac9a924 1-376
+tests/x1_cache_views.rs
+  h_8b0c426ac9a924 149,158,193
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f5c3d73dfdc85116723033431ca4d7a276844eb9",
+  "prompts": {},
+  "humans": {
+    "h_8b0c426ac9a924": {
+      "author": "Harsha Vardhan <harsha@ansl.ai>"
+    }
+  }
+}
