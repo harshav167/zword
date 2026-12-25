@@ -1,0 +1,36 @@
+src/decomp_store.rs
+  h_8b0c426ac9a924 3619-3624,3687-3689,3712-3715,3962-3987,4523-4567,4609-4611,5445-5459,6247-6282
+src/decompile/callee_reads.rs
+  h_8b0c426ac9a924 1391-1395,1558-1559,2026-2103
+src/decompile/callees.rs
+  h_8b0c426ac9a924 261,863-867,3278,3305-3306,4210-4234,5761-5769,5795,5809,5820-5875,7398-7399
+src/decompile/calls.rs
+  h_8b0c426ac9a924 670-687
+src/decompile/elf_plt_exports.rs
+  h_8b0c426ac9a924 474-485
+src/decompile/itanium_names.rs
+  h_8b0c426ac9a924 884-895
+src/decompile/objc_messages.rs
+  h_8b0c426ac9a924 613-711
+src/decompile/pe32_thunks.rs
+  h_8b0c426ac9a924 252-263
+src/decompile/pipeline.rs
+  h_8b0c426ac9a924 3055-3062
+src/dyld_meta.rs
+  h_8b0c426ac9a924 91
+src/macho_meta_query.rs
+  h_8b0c426ac9a924 121-154
+src/swift.rs
+  h_8b0c426ac9a924 983-987,996-1027
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ed86f6a6a1da09a93e84baefe14f69428d2fc971",
+  "prompts": {},
+  "humans": {
+    "h_8b0c426ac9a924": {
+      "author": "Harsha Vardhan <harsha@ansl.ai>"
+    }
+  }
+}
