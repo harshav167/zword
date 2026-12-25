@@ -1,0 +1,58 @@
+docs/dyld-shared-cache.md
+  h_8b0c426ac9a924 310-312,344-397
+src/bin/zword-mcp.rs
+  h_8b0c426ac9a924 15950-15951
+src/decomp_store/literal_answers.rs
+  h_8b0c426ac9a924 82,164-167,310-313,319,321-326
+src/decomp_store/literal_wire.rs
+  h_8b0c426ac9a924 60-73,228-233,363,365-371,373-382,443,516-524
+src/decompile/callees.rs
+  h_8b0c426ac9a924 4561-4566
+src/decompile/callees_tests.rs
+  h_8b0c426ac9a924 1722-1790
+src/decompile/condense_canary.rs
+  h_8b0c426ac9a924 139-148,150,154,157,160,162,244-251,254-255,261-268,363-395
+src/decompile/itanium_names.rs
+  h_8b0c426ac9a924 674-679
+src/decompile/literals.rs
+  h_8b0c426ac9a924 162-166
+src/decompile/pipeline.rs
+  h_8b0c426ac9a924 78-80,226-238,2209-2214
+src/dyld_analysis.rs
+  h_8b0c426ac9a924 504-510
+src/dyld_analysis/binding.rs
+  h_8b0c426ac9a924 18-29,52-54,85-88,252-288,299,319-324,329-336,342-347,356,366,370-381
+src/dyld_code.rs
+  h_8b0c426ac9a924 366-370
+src/dyld_inplace.rs
+  h_8b0c426ac9a924 107-109,599-608,645-646,757,821,886,896,899-905,910,917-920,922,924-976
+src/macho_meta_query.rs
+  h_8b0c426ac9a924 128-132,138-141,145-152,166
+src/onecall.rs
+  h_8b0c426ac9a924 4123-4125,4154-4185,4691-4703,4730-4762,4771-4780,7244,7254-7255,7301-7303,7305-7307
+src/quick_refs.rs
+  h_8b0c426ac9a924 58-60,811-815,891-900,971,988-994,1095-1099,2663,2677,2707-2712,2714,2762,2922,3517,3578,3630,3930,4272
+src/store.rs
+  h_8b0c426ac9a924 4900-4907,4916,4925-4929,5056
+src/sweep.rs
+  h_8b0c426ac9a924 7053,8111,9333
+tests/dyld_builder/mod.rs
+  h_8b0c426ac9a924 123-125,141-142,208-211,228-230,429-443,487-492,1050-1062,1512-1662
+tests/dyld_cache_support.rs
+  h_8b0c426ac9a924 1083-1097,1597-1920
+tests/dyld_inplace.rs
+  h_8b0c426ac9a924 650-673,675-697
+tests/objc_metadata.rs
+  h_8b0c426ac9a924 1017-1032
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "ae7ee8ec930e2ac4aeb9aea7662dbe273ea95657",
+  "prompts": {},
+  "humans": {
+    "h_8b0c426ac9a924": {
+      "author": "Harsha Vardhan <harsha@ansl.ai>"
+    }
+  }
+}
