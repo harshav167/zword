@@ -1,0 +1,16 @@
+src/objc.rs
+  h_8b0c426ac9a924 88-91,583-598
+tests/objc_metadata.rs
+  h_8b0c426ac9a924 942-993
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "130829ed59be193d0e92e267447ffb45243f2c4b",
+  "prompts": {},
+  "humans": {
+    "h_8b0c426ac9a924": {
+      "author": "Harsha Vardhan <harsha@ansl.ai>"
+    }
+  }
+}
