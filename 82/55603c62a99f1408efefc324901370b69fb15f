@@ -1,0 +1,40 @@
+src/decomp_store.rs
+  h_8b0c426ac9a924 3724-3725,3895,3918-3919,4217-4225,4876-4877,4882-4896,4949,5769-5776,6462-6473,14620,14623-14626,15551-15574
+src/decomp_store/mixed_status_tests.rs
+  h_8b0c426ac9a924 106
+src/decompile.rs
+  h_8b0c426ac9a924 18
+src/decompile/aarch64_dead_args.rs
+  h_8b0c426ac9a924 1-606
+src/decompile/callee_reads.rs
+  h_8b0c426ac9a924 2396-2397,2631,3138-3166
+src/decompile/callees.rs
+  h_8b0c426ac9a924 161-162,182,186,217,265,4400-4405
+src/decompile/callees_chkstk_tests.rs
+  h_8b0c426ac9a924 409-411,413,439,441
+src/decompile/calls.rs
+  h_8b0c426ac9a924 669-675,2451-2460,5068-5072,5077,5090-5092,5127-5135,6950,7449-7498,8673,8707,8793
+src/decompile/elf_plt_exports.rs
+  h_8b0c426ac9a924 501-504
+src/decompile/itanium_names.rs
+  h_8b0c426ac9a924 908-911
+src/decompile/pe32_thunks.rs
+  h_8b0c426ac9a924 354-357
+src/decompile/pipeline.rs
+  h_8b0c426ac9a924 2845
+src/decompile/profile.rs
+  h_8b0c426ac9a924 625-627,1406-1409,1909-1911,2050,2764-2766,3060-3062,4084-4113,4661,5933-5936,6333-6336,7031,7112,7117,7123,7233,7584-7585,8161-8163,9114,10053,10433-10435,10440-10441,10443,11663-11670,11922-11932
+src/decompile/summary.rs
+  h_8b0c426ac9a924 349-354,357-359,361-364,366-368,370-392,394,1200-1246
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8255603c62a99f1408efefc324901370b69fb15f",
+  "prompts": {},
+  "humans": {
+    "h_8b0c426ac9a924": {
+      "author": "Harsha Vardhan <harsha@ansl.ai>"
+    }
+  }
+}
