@@ -1,0 +1,16 @@
+src/emulate/memory.rs
+  h_8b0c426ac9a924 165-167,180,341-406,549-573
+tests/dyld_cache_support.rs
+  h_8b0c426ac9a924 1770-1819
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "d3ce0e689723e84832ccc5b85a05559a2992a663",
+  "prompts": {},
+  "humans": {
+    "h_8b0c426ac9a924": {
+      "author": "Harsha Vardhan <harsha@ansl.ai>"
+    }
+  }
+}
