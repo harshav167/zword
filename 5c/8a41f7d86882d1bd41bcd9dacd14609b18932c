@@ -1,0 +1,50 @@
+docs/dyld-shared-cache.md
+  h_8b0c426ac9a924 292-304
+src/analysis.rs
+  h_8b0c426ac9a924 6907-6917
+src/decomp_store/literal_answers.rs
+  h_8b0c426ac9a924 82,164-167,315,317-322,326-329
+src/decomp_store/literal_wire.rs
+  h_8b0c426ac9a924 60-73,228-233,363,365-371,373-382,443,516-524
+src/decompile/callees.rs
+  h_8b0c426ac9a924 3583,3587-3597,4095-4149,4181-4189,4246-4248,4268-4273,4301-4306,4308-4311,4619-4632,4637-4638,4714-4715,4721,4727-4728,4750-4760,5357-5362,5364-5376
+src/decompile/condense_canary.rs
+  h_8b0c426ac9a924 139-148,150,154,157,160,162,244-251,254-255,261-268,363-395
+src/decompile/itanium_names.rs
+  h_8b0c426ac9a924 678-683
+src/decompile/literals.rs
+  h_8b0c426ac9a924 162-166
+src/decompile/objc_messages.rs
+  h_8b0c426ac9a924 85-86,102,194-199,286-291
+src/decompile/pipeline.rs
+  h_8b0c426ac9a924 89-92,288-300,2704-2709
+src/dyld_analysis.rs
+  h_8b0c426ac9a924 38,71-74,147-150,190-193,537
+src/dyld_analysis/binding.rs
+  h_8b0c426ac9a924 1-426
+src/dyld_code.rs
+  h_8b0c426ac9a924 261,366-370
+src/dyld_symbols.rs
+  h_8b0c426ac9a924 697-700,706-710,818-820,832-838,846-869,872-883
+src/image.rs
+  h_8b0c426ac9a924 2368-2380
+src/onecall.rs
+  h_8b0c426ac9a924 4819-4831,4858-4890,4899-4907,7080,7243,7245,7258,7451-7463,7509-7511
+src/quick_refs.rs
+  h_8b0c426ac9a924 66-69,820-824,900-912,983,1007-1013,1114-1118,2696,2710,2740-2745,2747,2795,2960,3587,3648,3700,4000,4342
+tests/dyld_builder/mod.rs
+  h_8b0c426ac9a924 139-149,163-167,170-180,249-252,265-267,487-501,545-550,1127,1133,1141-1142,1146-1163,1386-1395,1520,1643-1795
+tests/dyld_cache_support.rs
+  h_8b0c426ac9a924 1269-1283,1785-2158
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "5c8a41f7d86882d1bd41bcd9dacd14609b18932c",
+  "prompts": {},
+  "humans": {
+    "h_8b0c426ac9a924": {
+      "author": "Harsha Vardhan <harsha@ansl.ai>"
+    }
+  }
+}
