@@ -1,0 +1,36 @@
+docs/dyld-shared-cache.md
+  h_8b0c426ac9a924 284-298
+src/bin/zword-mcp.rs
+  h_8b0c426ac9a924 16039-16040
+src/dyld_inplace.rs
+  h_8b0c426ac9a924 107-109,599-610,613-621,646-647,662-941
+src/dyld_inplace/tests.rs
+  h_8b0c426ac9a924 183-207
+src/dyld_query.rs
+  h_8b0c426ac9a924 344
+src/dyld_view.rs
+  h_8b0c426ac9a924 469,535-537,553-560,578,588
+src/macho_meta_query.rs
+  h_8b0c426ac9a924 128-132,138-141,145-152,161
+src/native_view.rs
+  h_8b0c426ac9a924 211-221,225,279,286-305,438,454
+src/onecall.rs
+  h_8b0c426ac9a924 4263-4265,4294-4328,7063,7226,7228,7241,7479-7493
+src/store.rs
+  h_8b0c426ac9a924 3388-3393,4194-4205,4216,4219,4225-4233,4251,4670,4685-4686,4689,4748,4757,4763,4778-4801,4811-4812,4815-4829,4832,4868,4876-4877,4880-4881,4884,4886-4887,5122,5126,5175,5182-5199,5203-5211,5216-5220,5224,5387,5390-5406,5479
+src/sweep.rs
+  h_8b0c426ac9a924 53-54,57-58,7332,8441,9630-9638,9667-9674
+tests/dyld_inplace.rs
+  h_8b0c426ac9a924 598-787
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f31c614aadf61dd2f409813f2ca9befdc9f97fbd",
+  "prompts": {},
+  "humans": {
+    "h_8b0c426ac9a924": {
+      "author": "Harsha Vardhan <harsha@ansl.ai>"
+    }
+  }
+}
