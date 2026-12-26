@@ -1,0 +1,63 @@
+src/dyld_meta.rs
+  h_8b0c426ac9a924 94-97,100,111-119
+src/decomp_store.rs
+  h_8b0c426ac9a924 4482,4526-4533,4543-4544,4548-4557,4569-4574,4580-4589,13549-13635
+src/sweep/action_pad_tests.rs
+  h_8b0c426ac9a924 507-510
+src/macho_meta_query.rs
+  h_8b0c426ac9a924 121-127,153-167,169-177,215-216
+src/decompile/itanium_names_tests.rs
+  h_8b0c426ac9a924 669-670,672
+src/decomp_store/literal_wire.rs
+  h_8b0c426ac9a924 25,27-28,96-99,305-310,367,453-456,466,585-588,722
+  h_8b0c426ac9a924 26
+src/dyld_query.rs
+  h_8b0c426ac9a924 354,362,788-790
+src/decompile/calls.rs
+  h_8b0c426ac9a924 3740-3744,3749,3759-3761,3792-3800,5507,5525,5528-5537
+src/decompile/emit.rs
+  h_8b0c426ac9a924 1317-1380,1472,1584-1585,1589,1592-1593,1685
+tests/dyld_cache_support.rs
+  h_8b0c426ac9a924 1925-1974
+src/decompile/callees.rs
+  h_8b0c426ac9a924 260-264,5826-5831,5835-5850,5865-5877,5880,5882-5883,5893-5897,5901
+src/decompile/emit_tests.rs
+  h_8b0c426ac9a924 1644-1690
+src/decompile/profile.rs
+  h_8b0c426ac9a924 4077-4083
+src/decompile/callee_reads.rs
+  h_8b0c426ac9a924 1396-1398,1563,2093-2103
+src/sweep/tests/dispatch_keys.rs
+  h_8b0c426ac9a924 152-155
+src/emulate/memory.rs
+  h_8b0c426ac9a924 349
+src/decompile/callees_tests.rs
+  h_8b0c426ac9a924 1791-1884
+src/decomp_store/literal_answers.rs
+  h_8b0c426ac9a924 90-92,167-172,339-353,505-506,510-514,594-649
+src/decompile/itanium_names.rs
+  h_8b0c426ac9a924 684-687
+src/decompile/aarch64_conversion_names_tests.rs
+  h_8b0c426ac9a924 34,38-39
+src/decomp_store/mixed_status_tests.rs
+  h_8b0c426ac9a924 105
+src/dyld_symbols.rs
+  h_8b0c426ac9a924 43-45,49-55,568-569,571,594,660-669,672-673,688-700,905-907
+src/decompile/emit_text.rs
+  h_8b0c426ac9a924 10182-10188,10194,10196,10216
+src/decompile/callees_chkstk_tests.rs
+  h_8b0c426ac9a924 409-413,432-436
+src/decompile/objc_messages.rs
+  h_8b0c426ac9a924 643-645,648-667,676,678
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "aaaac9e223a275f945650bcc7d2eb037ecbc941e",
+  "prompts": {},
+  "humans": {
+    "h_8b0c426ac9a924": {
+      "author": "Harsha Vardhan <harsha@ansl.ai>"
+    }
+  }
+}
