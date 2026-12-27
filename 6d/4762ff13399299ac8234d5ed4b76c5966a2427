@@ -1,0 +1,48 @@
+src/decomp_store.rs
+  h_8b0c426ac9a924 3724-3729,3899-3901,3924-3927,4225-4250,4901-4902,4907-4977,5030-5032,5817-5831,6502-6537,14745-14746,14748,15673-15729
+src/decomp_store/literal_answers.rs
+  h_8b0c426ac9a924 470-471,473
+src/decomp_store/mixed_status_tests.rs
+  h_8b0c426ac9a924 106
+src/decompile/callee_reads.rs
+  h_8b0c426ac9a924 2422-2429,2681-2683,3188-3275
+src/decompile/callees.rs
+  h_8b0c426ac9a924 161-162,182,186,217,265,928-932,3390,3417-3418,4680-4704,6328-6337,6363,6377,6388-6468,7985-7986
+src/decompile/callees_chkstk_tests.rs
+  h_8b0c426ac9a924 409-411,413,439,441
+src/decompile/callees_tests.rs
+  h_8b0c426ac9a924 1716-1803
+src/decompile/calls.rs
+  h_8b0c426ac9a924 733-751
+src/decompile/elf_plt_exports.rs
+  h_8b0c426ac9a924 540-551
+src/decompile/itanium_names.rs
+  h_8b0c426ac9a924 940-951
+src/decompile/objc_messages.rs
+  h_8b0c426ac9a924 520-549,564-565,606-720
+src/decompile/objc_messages_tests.rs
+  h_8b0c426ac9a924 556-625
+src/decompile/pe32_thunks.rs
+  h_8b0c426ac9a924 393-404
+src/decompile/pipeline.rs
+  h_8b0c426ac9a924 3840-3847
+src/decompile/profile.rs
+  h_8b0c426ac9a924 632-634,1417-1420,1921,2073,2790-2792,3086-3088,4110-4115,4119-4141,5984-5987,6388-6391,10185,10566-10567,10569,10580,10585,11808-11809,11811-11815,12071-12076
+src/dyld_meta.rs
+  h_8b0c426ac9a924 115-127,129
+src/macho_meta_query.rs
+  h_8b0c426ac9a924 121-171
+src/swift.rs
+  h_8b0c426ac9a924 983-987,996-1027
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "6d4762ff13399299ac8234d5ed4b76c5966a2427",
+  "prompts": {},
+  "humans": {
+    "h_8b0c426ac9a924": {
+      "author": "Harsha Vardhan <harsha@ansl.ai>"
+    }
+  }
+}
