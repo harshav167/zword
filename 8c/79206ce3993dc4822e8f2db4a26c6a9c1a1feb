@@ -1,0 +1,40 @@
+src/decompile/emit_text.rs
+  h_8b0c426ac9a924 634,4627-4640,4649-4656,4751-4787,11514,12220-12263,12607-12621
+src/decomp_store/literal_answers.rs
+  h_8b0c426ac9a924 89-91,166-171,323-337,497,578-633
+src/decomp_store.rs
+  h_8b0c426ac9a924 14578,14581-14584
+src/decompile/literals.rs
+  h_8b0c426ac9a924 162-167,465-543,677,819-821
+src/decompile/calls.rs
+  h_8b0c426ac9a924 5163-5230,6984,7688-7724,7726,8694,8728,8814
+src/decompile/callees_chkstk_tests.rs
+  h_8b0c426ac9a924 409-411,413,439,441
+src/decompile/pipeline.rs
+  h_8b0c426ac9a924 2845
+src/macho_fixups.rs
+  h_8b0c426ac9a924 442-443,448-449,630,765,1130,1138,1173,2831-2886
+src/decompile/itanium_names.rs
+  h_8b0c426ac9a924 678-681
+src/decompile/names.rs
+  h_8b0c426ac9a924 132-136
+src/decomp_store/literal_wire.rs
+  h_8b0c426ac9a924 25-28,83-86,287-292,349,421-424,433,543-546,680
+src/decompile/objc_messages_tests.rs
+  h_8b0c426ac9a924 556-588
+src/decompile/callees.rs
+  h_8b0c426ac9a924 161-162,182,186,217,265,1062-1065,1073-1075,1137-1142,1145,1148,1151,1154,1205-1229,1289,3464-3468,4709-4717,5318-5323,7961
+src/decompile/profile.rs
+  h_8b0c426ac9a924 631-634,1417-1420,1920-1923,2073,2790-2792,3086-3088,4110-4141,4695,5984-5987,6388-6391,7070,7251-7252,7254,7258,7261,7277,7289,7292,7323,7476,7518,7754,8292-8293,8296,8300,9245,10185,10568-10569,10574-10577,10580-10583,11806-11813,12068-12074
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "8c79206ce3993dc4822e8f2db4a26c6a9c1a1feb",
+  "prompts": {},
+  "humans": {
+    "h_8b0c426ac9a924": {
+      "author": "Harsha Vardhan <harsha@ansl.ai>"
+    }
+  }
+}
